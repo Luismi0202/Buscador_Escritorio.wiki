@@ -14,6 +14,7 @@ Key Features at This Stage:
 2. A simple graphical interface using Tkinter.
 3. Local storage of search history in JSON.
 
+https://www.linkedin.com/posts/luis-miguel-gomila-dominguez-90286b361_github-luismi0202buscadorescritorio-activity-7321175216628330499-MGJa?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFoBpVIBJfXYHNU529B5oLlovsIZG339VzI
 ---
 
 ## Stage 2: Prototype Uploaded
