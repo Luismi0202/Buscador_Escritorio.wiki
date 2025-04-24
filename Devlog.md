@@ -1,4 +1,4 @@
-[https://www.linkedin.com/in/luis-miguel-gomila-dominguez-90286b361/](¡Puedes ver mi linkedin en español donde iré informando!)
+[¡Puedes ver mi linkedin en español donde también ire informando sobre este proyecto y sus cambios!](https://www.linkedin.com/in/luis-miguel-gomila-dominguez-90286b361/)
 
 # Desktop Searcher Development Log
 
