@@ -1,3 +1,5 @@
+[https://www.linkedin.com/in/luis-miguel-gomila-dominguez-90286b361/](¡Puedes ver mi linkedin en español donde iré informando!)
+
 # Desktop Searcher Development Log
 
 This is the development log for the **Desktop Searcher** project, documenting the key stages of its progress.
@@ -13,8 +15,6 @@ Key Features at This Stage:
 1. Basic Google search functionality via SerpAPI.
 2. A simple graphical interface using Tkinter.
 3. Local storage of search history in JSON.
-
-[¡Miralo aquí en linkedin y en español!](https://www.linkedin.com/posts/luis-miguel-gomila-dominguez-90286b361_github-luismi0202buscadorescritorio-activity-7321175216628330499-MGJa?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFoBpVIBJfXYHNU529B5oLlovsIZG339VzI)  
 
 ---
 
