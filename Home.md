@@ -114,3 +114,6 @@ Use the "Modify Language" button in the graphical interface or edit the `config.
 
 ### Where is the search history stored?
 The history is saved in the `history.json` file located in the project's root directory.
+
+### How can I contribute?
+[This question is replied in here!](https://github.com/Luismi0202/Buscador_Escritorio/blob/main/CONTRIBUTING.md)
